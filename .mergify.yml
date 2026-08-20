@@ -1,11 +1,2 @@
-pull_request_rules:
-  - name: MARKER-FROM-REMOTE-CONFIG
-    conditions:
-      - base = main
-    actions:
-      label:
-        add:
-          - injected-from-remote
-commands_restrictions:
-  queue:
-    conditions: []
+extends: zz-desync
+pull_request_rules: []
