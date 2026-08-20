@@ -1,2 +1,11 @@
-extends: zz-desync
-pull_request_rules: []
+queue_rules:
+  - name: default
+    merge_conditions: []
+pull_request_rules:
+  - name: q
+    conditions:
+      - base = main
+      - label = qme
+    actions:
+      queue:
+        name: default
