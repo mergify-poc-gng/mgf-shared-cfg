@@ -1,11 +1,8 @@
-queue_rules:
-  - name: default
-    merge_conditions: []
 pull_request_rules:
-  - name: q
+  - name: PUBLIC-SOURCE-RULE-CONTROL
     conditions:
       - base = main
-      - label = qme
     actions:
-      queue:
-        name: default
+      label:
+        add:
+          - from-public-config
